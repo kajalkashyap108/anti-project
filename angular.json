@@ -15,6 +15,7 @@
       "architect": {
         "build": {
           "builder": "@angular/build:application",
+          "outputPath": "dist/anti-project",
           "options": {
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
@@ -26,7 +27,8 @@
             ],
             "styles": [
               "src/styles.css"
-            ]
+            ],
+            "serviceWorker": false
           },
           "configurations": {
             "production": {
